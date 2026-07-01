@@ -1,0 +1,39 @@
+experiment:
+  name: "baseline_rag"
+  version: 1.0
+  description: "Initial retrieval quality analysis with basic rag"
+
+dataset:
+  path: "data/master-thesis-hyosang-kim.pdf"
+  sample_size: 100
+  random_seed: 42
+
+embeddings:
+  model_name: "nomic-embed-text"
+
+vector_store:
+  name: "chroma"
+  collection_name: "collection"
+
+retriever:
+  top_k: 5
+
+llm:
+  model_name: "mistral:latest"
+  parameters:
+    temperature: 0.0
+
+# TODO: evaluations of results for each RAG step 
+evaluation:
+  metrics:
+    - ""
+    - ""
+
+observability:
+  save_traces: True
+
+failure_analysis:
+  enabled: True
+
+
+

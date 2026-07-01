@@ -1,0 +1,8 @@
+{
+    "step": "chunking",
+    "source": "master-thesis-hyosang-kim.pdf",
+    "chunks": 221,
+    "total_char": 187225,
+    "total_words": 27554,
+    "avg_words": "124.7"
+}
