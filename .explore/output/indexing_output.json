@@ -1,0 +1,7 @@
+{
+    "step": "indexing",
+    "source": "master-thesis-hyosang-kim.pdf",
+    "embedding_model": "nomic-embed-text",
+    "storage_name": "chroma-collection",
+    "unique_ids": 221
+}

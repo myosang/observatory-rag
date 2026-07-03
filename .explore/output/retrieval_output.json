@@ -1,0 +1,167 @@
+[
+    {
+        "original_query": "how are the parameters in each model defined?",
+        "rewritten_query": "What are the definitions and specifications of the parameters for each machine learning or deep learning model?",
+        "docs": [
+            {
+                "page_content": "the criteria used for their selection, and the speci\ufb01c datasets chosen, along with the reasons\nfor their use.\nThe results section will present \ufb01ndings from four analyses: two analyses using one method\nwith two datasets (referred to as Experiment 1) and two analyses using the second method\nwith the same datasets (referred to as Experiment 2). An aggregated results section will\nfollow, providing a comprehensive discussion of the combined \ufb01ndings from Experiment 1\nand 2.\nFinally, the conclusion will summarize the thesis, addressing its limitations and\nproposing directions for future research related to the topic.\nModel 1 \n(LDA)\nModel 2 \n(Clustering)\n test\n(chi-square)\n\u201cTopics are independent of Political leaning of the participants\u201d\nTopic modeling\nPolitical group1 vs Political group2\n test\n(chi-square)\nPolitical group1 vs Political group2\nFigure 1.1: Thesis structure. Each dataset will go through the top-down process from this \ufb01gure.",
+                "metadata": {
+                    "id": 2,
+                    "relevance_score": 4.679588892031461e-05,
+                    "page": 12,
+                    "source": "master-thesis-hyosang-kim.pdf"
+                }
+            },
+            {
+                "page_content": "clustering model. DistilBERT, a transformer-based models excelled in capturing contextual\nrelationships of data compared to the other embedding models.\nThis research provides methodological insights into topic modeling by comparing widely",
+                "metadata": {
+                    "id": 0,
+                    "relevance_score": 3.847341940854676e-05,
+                    "page": 68,
+                    "source": "master-thesis-hyosang-kim.pdf"
+                }
+            },
+            {
+                "page_content": "the data cleanliness, feature extraction preparing the input data for the modeling, followed\nby the application of topic modeling techniques, and concluding with the evaluation of the\nmodels\u2019 e\ufb00ectiveness. This process was identically implemented with two di\ufb00erent dataset;\nANES 2.2.1 and Knowledge-exploration 2.2.2. This pipeline aims for a systemic and repli-\ncable approach to investigating whether political orientation in\ufb02uences the topics derived\nfrom open-ended survey responses.\n2.3.1\nData preprocessing\nThe \ufb01rst stage of the pipeline is to preprocessing the data which involves overall procedures\nto process the text before the modeling part. Therefore, it is a crucial step to ensure the\ndata quality and readiness for modeling. Initially for duplicated or null values were checked\nin the dataset. For the ANES dataset, there was no duplicated rows of the data however,\nthere are quite a lot of null values in the dataset. The null values were spotted di\ufb00erently",
+                "metadata": {
+                    "id": 1,
+                    "relevance_score": 2.773529922706075e-05,
+                    "page": 36,
+                    "source": "master-thesis-hyosang-kim.pdf"
+                }
+            }
+        ]
+    },
+    {
+        "original_query": "Explain topic distribution in Knowledge-exploration dataset",
+        "rewritten_query": "Explain how topics are distributed across documents in the Knowledge-Exploration dataset.",
+        "docs": [
+            {
+                "page_content": "26\n2 Methods\nFigure 2.17: Topic Prominence in Stacked Responses: Knowledge-exploration Dataset. This \ufb01gure\nillustrates the distribution and prominence of topics extracted from the Knowledge-\nexploration dataset using LDA (Latent Dirichlet Allocation). The stacked bars repre-\nsent the proportion of responses assigned to each topic, where there are 8 topics were\ndetected, and it shows one topic is signi\ufb01cantly bigger and positioned independent from\nthe rest of the topics clustered.",
+                "metadata": {
+                    "id": 2,
+                    "relevance_score": 0.9960399866104126,
+                    "page": 34,
+                    "source": "master-thesis-hyosang-kim.pdf"
+                }
+            },
+            {
+                "page_content": "by a distribution over words. The topic modeling has been using this model with a plenty\nprevious research were found with such as Jacobi et al. [33], Finch et al. [23] and Buenano-\nFernandez et al. [11]. To optimize the LDA model, main parameter to be tuned was the\nnumber of the topics to \ufb01nd in the corpus. As there is no clear guidelines for the number\nof topics choice, the best approach was to empirically observe the performance of the LDA\non the given dataset by changing the topics. So the c_v coherence score was calculated by\nrunning the LDA model with di\ufb00erent number of topics.\nIn parallel with LDA, clustering techniques were also applied to both dataset using the\nk-means, OPTICS, and HDBSCAN. These models were selected as they have been recently\nresearched as an alternative method, which use unsupervised pre-trained word embedding\nand assume the topics or key themes found in the previous research which used clustering",
+                "metadata": {
+                    "id": 3,
+                    "relevance_score": 0.07854878157377243,
+                    "page": 38,
+                    "source": "master-thesis-hyosang-kim.pdf"
+                }
+            },
+            {
+                "page_content": "topics, as it preserves the natural distribution of words without additional weighting. In\ncontrast, TF-IDF adjusts word importance based on their frequency across the corpus, down-\nweighting common terms and up-weighting rare ones. While this is bene\ufb01cial for tasks like\ndocument similarity, it can disrupt the co-occurrence information crucial for LDA, leading\nto less coherent topics.\nThis phenomenon is supported by research indicating that TF-IDF\u2019s weighting scheme may",
+                "metadata": {
+                    "id": 1,
+                    "relevance_score": 0.03938945010304451,
+                    "page": 45,
+                    "source": "master-thesis-hyosang-kim.pdf"
+                }
+            }
+        ]
+    },
+    {
+        "original_query": "What are the communities found in dataset ANES?",
+        "rewritten_query": "What are the community clusters identified within the dataset \"American National Election Study (ANES)\"?",
+        "docs": [
+            {
+                "page_content": "3.1 Experiment 1\n45\nFigure 3.4: Dendrogram of Clustering on ANES data.\nThis graph shows how the hierarchies of\nrespondents from the clustering results can be seen. By cutting the distance between\nthe instances at 650, three distinct clusters can be observed.\nThe top 7 terms result is di\ufb03cult to be interpreted with only the terms, but we could see that\nthe three communities share \u2018pandemic\u2019 keywords. Also, compared to the LDA result, each\ncommunity have more unique terms such as community 0 represents \u2018social\u2019, \u2018economy\u2019, then\ncommunity 1 does \u2018division, partisanship\u2019, and community 2 about \u2018citizen\u2019, and \u2018state\u2019. It\nwas still di\ufb03cult to see the clear di\ufb00erence between the responses from di\ufb00erent communities.\nTo look into the number of respondents of each community, there were 1337 respondents\nlabeled as community 0, 2978 as community 1, and 1550 as community 2. Approaching with\nquantitative method, coherence score was noted 0.492 and cluster diversity score was 0.90.",
+                "metadata": {
+                    "id": 3,
+                    "relevance_score": 0.9463850855827332,
+                    "page": 53,
+                    "source": "master-thesis-hyosang-kim.pdf"
+                }
+            },
+            {
+                "page_content": "54\n3 Results\nFigure 3.13: K-means clustering on Knowledge-exploration data.\nThis \ufb01gure illustrates how the\nrespondents were grouped into each cluster 0, 1, 2 which is labeled by the cluster label\nlegend on the right-side bar.\npoints, and community 2 of 60. To look into the main topics for each cluster, Top-7 frequent\nterms were observed.\n\u2022 Community 0: people, make, job, sex, mixed, hire, promotion\n\u2022 Community 1: woman, gender, equal, position, scheme, education, training\n\u2022 Community 2: men, woman, equality, equal, gender, pay, improve\nThe topics emerging from each community did not exhibit strictly distinct boundaries; how-\never, certain unique terms were associated with each community. For instance, terms like\n\u2018hire\u2019 and \u2018job\u2019 were prominent in Community 0, \u2018education\u2019 and \u2018training\u2019 were prevalent\nin Community 1, while Community 2 featured terms such as \u2018pay\u2019 and \u2018improve\u2019. Based\non these key terms, the initial interpretation of each community\u2019s focus can be summarized",
+                "metadata": {
+                    "id": 1,
+                    "relevance_score": 0.14055678248405457,
+                    "page": 62,
+                    "source": "master-thesis-hyosang-kim.pdf"
+                }
+            },
+            {
+                "page_content": "prede\ufb01ned in advance, making it especially useful for datasets with variable density struc-\ntures. It is also suitable for out dataset which has not-known data structure but also high\ndimensional so that it may have clusters with di\ufb00erent densities. OPTICS reveals clusters\nby identifying areas of high density separated by regions of lower density, which allows it to\nadapt to each dataset\u2019s speci\ufb01c structures.\nHDBSCAN(Hierarchical Density-Based Spatial Clustering of Applications with Noise) en-\nables the density-based clustering, making it robust for handling noise and capturing variable\ncluster shapes from complex patterns in the data. By comparing the result from each clus-\ntering techniques, one model was chosen for the analysis and the interpretation combined\nwith the LDA result. This study expects to provide comprehensive view of potential topics\nexisting in the text data with the combination of LDA and clustering model.\n2.3.4\nEvaluation",
+                "metadata": {
+                    "id": 2,
+                    "relevance_score": 0.006102881859987974,
+                    "page": 38,
+                    "source": "master-thesis-hyosang-kim.pdf"
+                }
+            }
+        ]
+    },
+    {
+        "original_query": "Describe the difference in communities that are found in dataset ANES and Knowledge-exploration",
+        "rewritten_query": "What is the difference between community structures in datasets \"ANES\" and \"Knowledge-exploration\", specifically in relation to AI?",
+        "docs": [
+            {
+                "page_content": "54\n3 Results\nFigure 3.13: K-means clustering on Knowledge-exploration data.\nThis \ufb01gure illustrates how the\nrespondents were grouped into each cluster 0, 1, 2 which is labeled by the cluster label\nlegend on the right-side bar.\npoints, and community 2 of 60. To look into the main topics for each cluster, Top-7 frequent\nterms were observed.\n\u2022 Community 0: people, make, job, sex, mixed, hire, promotion\n\u2022 Community 1: woman, gender, equal, position, scheme, education, training\n\u2022 Community 2: men, woman, equality, equal, gender, pay, improve\nThe topics emerging from each community did not exhibit strictly distinct boundaries; how-\never, certain unique terms were associated with each community. For instance, terms like\n\u2018hire\u2019 and \u2018job\u2019 were prominent in Community 0, \u2018education\u2019 and \u2018training\u2019 were prevalent\nin Community 1, while Community 2 featured terms such as \u2018pay\u2019 and \u2018improve\u2019. Based\non these key terms, the initial interpretation of each community\u2019s focus can be summarized",
+                "metadata": {
+                    "id": 2,
+                    "relevance_score": 0.21325843036174774,
+                    "page": 62,
+                    "source": "master-thesis-hyosang-kim.pdf"
+                }
+            },
+            {
+                "page_content": "26\n2 Methods\nFigure 2.17: Topic Prominence in Stacked Responses: Knowledge-exploration Dataset. This \ufb01gure\nillustrates the distribution and prominence of topics extracted from the Knowledge-\nexploration dataset using LDA (Latent Dirichlet Allocation). The stacked bars repre-\nsent the proportion of responses assigned to each topic, where there are 8 topics were\ndetected, and it shows one topic is signi\ufb01cantly bigger and positioned independent from\nthe rest of the topics clustered.",
+                "metadata": {
+                    "id": 0,
+                    "relevance_score": 0.03425995633006096,
+                    "page": 34,
+                    "source": "master-thesis-hyosang-kim.pdf"
+                }
+            },
+            {
+                "page_content": "34\n2 Methods\nexploration survey. In addition, centroid-based clustering mechanism of K-means also con-\ntributed to the consistent high Silhouette scores, as the mechanism e\ufb00ectively pairs with\nthe dense and high dimensional embeddings generated from the models like DistilBERT.\nThe simplicity, integrative and computational e\ufb03cient nature of K-means made robust and\nadaptable for diverse datasets like ANES.\nAlthough the highest silhouette score in the table is achieved by OPTICS when using Dis-\ntilBERT embeddings with concatenated representations, this result is context-speci\ufb01c and\ndoes not re\ufb02ect the overall robustness of the clustering model. The strong performance of\nOPTICS in speci\ufb01c cases can be explained by its ability to detect clusters of varying density,\nwhich complements DistilBERT embeddings that capture nuanced relationships. Neverthe-\nless, the variability in OPTICS\u2019 performance underscores K-Means as the preferred choice",
+                "metadata": {
+                    "id": 1,
+                    "relevance_score": 0.008092259988188744,
+                    "page": 42,
+                    "source": "master-thesis-hyosang-kim.pdf"
+                }
+            }
+        ]
+    },
+    {
+        "original_query": "Which configuration did author choose for dataset ANES and why? Explain the reason why was the configuration chosen",
+        "rewritten_query": "What is the configuration used by the author for the ANES dataset and what are the reasons behind this choice?",
+        "docs": [
+            {
+                "page_content": "implications of di\ufb00erent vectorization techniques on text mining applications.\nANES dataset\nThe coherence score cv of LDA coming from the Bag Of Words and TF-IDF are represented\nas in the Table 2.7. The input to the vectorizer was the concatenated three di\ufb00erent re-\nsponses. This indicated that the coherence of topics from LDA was better when the vectors\nwere converted using one-hot-encoding Bag of Words.\nKnowledge-exploration dataset\nIn Knowledge-exploration dataset as well, the input data to the vectorizer was the con-\ncatenated responses from each respondent. The coherence score cv was also higher when\nthe texts was vectorized with using the principle of Bag Of Words, instead of the TF-IDF\nvectorizer.",
+                "metadata": {
+                    "id": 1,
+                    "relevance_score": 0.05949760228395462,
+                    "page": 46,
+                    "source": "master-thesis-hyosang-kim.pdf"
+                }
+            },
+            {
+                "page_content": "the criteria used for their selection, and the speci\ufb01c datasets chosen, along with the reasons\nfor their use.\nThe results section will present \ufb01ndings from four analyses: two analyses using one method\nwith two datasets (referred to as Experiment 1) and two analyses using the second method\nwith the same datasets (referred to as Experiment 2). An aggregated results section will\nfollow, providing a comprehensive discussion of the combined \ufb01ndings from Experiment 1\nand 2.\nFinally, the conclusion will summarize the thesis, addressing its limitations and\nproposing directions for future research related to the topic.\nModel 1 \n(LDA)\nModel 2 \n(Clustering)\n test\n(chi-square)\n\u201cTopics are independent of Political leaning of the participants\u201d\nTopic modeling\nPolitical group1 vs Political group2\n test\n(chi-square)\nPolitical group1 vs Political group2\nFigure 1.1: Thesis structure. Each dataset will go through the top-down process from this \ufb01gure.",
+                "metadata": {
+                    "id": 3,
+                    "relevance_score": 0.0196597408503294,
+                    "page": 12,
+                    "source": "master-thesis-hyosang-kim.pdf"
+                }
+            },
+            {
+                "page_content": "which complements DistilBERT embeddings that capture nuanced relationships. Neverthe-\nless, the variability in OPTICS\u2019 performance underscores K-Means as the preferred choice\nfor its reliability and stability across diverse scenarios.\nKnowledge-exploration dataset\nClustering Model\nEmbedding\nModel\nCon\ufb01g. 1\nCon\ufb01g. 2\nCon\ufb01g. 3\nK-means\nWord2vec\n0.455\n0.393\n0.445\nGloVe\n0.430\n0.387\n0.439\nDistilBERT\n0.39\n0.69\n0.41\nOPTICS\nWord2vec\n0.6379\n0.59\n0.66\nGloVe\n0.64\n0.59\n0.74\nDistilBERT\n0.63\n0.75\n0.77\nHDBSCAN\nWord2vec\n0.02\n-0.015\n-0.013\nGloVe\n0.02\n-0.015\n0.09\nDistilBERT\nOnly\nsingle\ncluster\nde-\ntected, cannot\nbe calculated\n0.365\n0.324\nTable 2.4: Clustering model performance with di\ufb00erent embedding models and inputs.\nThe table presents the Silhouette score with di\ufb00erent clustering settings. Here, the\ncon\ufb01guration is how the embedding inputs are constructed.\nCon\ufb01g. 1: Responses for a respondent are concatenated into a single string, which\nbecomes the input to the embedding model.",
+                "metadata": {
+                    "id": 0,
+                    "relevance_score": 0.00036194201675243676,
+                    "page": 42,
+                    "source": "master-thesis-hyosang-kim.pdf"
+                }
+            }
+        ]
+    }
+]

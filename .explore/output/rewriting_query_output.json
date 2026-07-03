@@ -1,0 +1,22 @@
+[
+    {
+        "query": "how are the parameters in each model defined?",
+        "rewritten_query": "What are the definitions and specifications of the parameters for each machine learning or deep learning model?"
+    },
+    {
+        "query": "Explain topic distribution in Knowledge-exploration dataset",
+        "rewritten_query": "Explain how topics are distributed across documents in the Knowledge-Exploration dataset."
+    },
+    {
+        "query": "What are the communities found in dataset ANES?",
+        "rewritten_query": "What are the community clusters identified within the dataset \"American National Election Study (ANES)\"?"
+    },
+    {
+        "query": "Describe the difference in communities that are found in dataset ANES and Knowledge-exploration",
+        "rewritten_query": "What is the difference between community structures in datasets \"ANES\" and \"Knowledge-exploration\", specifically in relation to AI?"
+    },
+    {
+        "query": "Which configuration did author choose for dataset ANES and why? Explain the reason why was the configuration chosen",
+        "rewritten_query": "What is the configuration used by the author for the ANES dataset and what are the reasons behind this choice?"
+    }
+]
