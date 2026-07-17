@@ -4,19 +4,19 @@
         "rewritten_query": "What are the definitions and specifications of the parameters for each machine learning or deep learning model?"
     },
     {
-        "query": "Explain topic distribution in Knowledge-exploration dataset",
-        "rewritten_query": "Explain how topics are distributed across documents in the Knowledge-Exploration dataset."
+        "query": "Explain topic distribution in Knowledge-exploration dataset using Clustering method",
+        "rewritten_query": "Explain how clustering algorithms are applied to the Knowledge-exploration dataset to visualize and analyze the distribution of topics."
     },
     {
         "query": "What are the communities found in dataset ANES?",
         "rewritten_query": "What are the community clusters identified within the dataset \"American National Election Study (ANES)\"?"
     },
     {
-        "query": "Describe the difference in communities that are found in dataset ANES and Knowledge-exploration",
-        "rewritten_query": "What is the difference between community structures in datasets \"ANES\" and \"Knowledge-exploration\", specifically in relation to AI?"
+        "query": "Which features in dataset ANES influenced on the emergent topics in survey responses when analyzed through LDA?",
+        "rewritten_query": "Which features in dataset ANES have a significant impact on the emergence of topics in survey responses as identified by Latent Dirichlet Allocation (LDA) analysis?"
     },
     {
-        "query": "Which configuration did author choose for dataset ANES and why? Explain the reason why was the configuration chosen",
-        "rewritten_query": "What is the configuration used by the author for the ANES dataset and what are the reasons behind this choice?"
+        "query": "What is the hypothesis in this research and what is the conclusion on its verification?",
+        "rewritten_query": "What are the main findings (hypothesis) and conclusions regarding their validation/verification in this study?"
     }
 ]

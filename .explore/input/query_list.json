@@ -1,7 +1,7 @@
 [
     "how are the parameters in each model defined?",
-    "Explain topic distribution in Knowledge-exploration dataset",
+    "Explain topic distribution in Knowledge-exploration dataset using Clustering method",
     "What are the communities found in dataset ANES?",
-    "Describe the difference in communities that are found in dataset ANES and Knowledge-exploration",
-    "Which configuration did author choose for dataset ANES and why? Explain the reason why was the configuration chosen"
+    "Which features in dataset ANES influenced on the emergent topics in survey responses when analyzed through LDA?",
+    "What is the hypothesis in this research and what is the conclusion on its verification?"
 ]

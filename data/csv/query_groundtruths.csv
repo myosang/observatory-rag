@@ -1,0 +1,104 @@
+question,answer,chunk_0,chunk_1,chunk_2
+how are the parameters in each model defined?,"For LDA approach, author of this paper empirically observed the performance of the model
+on the given dataset by changing the topics. For K-Means model, the parameter of number of clusters is defined using elbow method and silhouette scores. For OPTICS and HDBSCAN, essential parameters are not required to be defined in advance.","To optimize the LDA model, main parameter to be tuned was the
+number of the topics to find in the corpus. As there is no clear guidelines for the number
+of topics choice, the best approach was to empirically observe the performance of the LDA
+on the given dataset by changing the topics. So the c_v coherence score was calculated by
+running the LDA model with diﬀerent number of topics.","The K-means algorithms
+partitions documents into a pre-determined number of clusters by minimizing the variance
+within each cluster. For both datasets, the optimal number of the clusters is defined using
+elbow method and silhouette score, which ensures that the clusters are optimized to be
+cohesive and meaningful. ","OPTICS(Ordering Points to Identify the Clustering Structure)
+is a density-based clustering method which does not require the number of clusters to be
+predefined in advance, making it especially useful for datasets with variable density struc-
+tures. It is also suitable for out dataset which has not-known data structure but also high
+dimensional so that it may have clusters with diﬀerent densities. OPTICS reveals clusters
+by identifying areas of high density separated by regions of lower density, which allows it to
+adapt to each dataset’s specific structures.
+HDBSCAN(Hierarchical Density-Based Spatial Clustering of Applications with Noise) en-
+ables the density-based clustering, making it robust for handling noise and capturing variable
+cluster shapes from complex patterns in the data. By comparing the result from each clus-
+tering techniques, one model was chosen for the analysis and the interpretation combined
+with the LDA result. This study expects to provide comprehensive view of potential topics
+existing in the text data with the combination of LDA and clustering model."
+Explain topic distribution in Knowledge-exploration dataset using Clustering method,"It is difficult to categorize the topics exclusively to each other since the data points are sparsely agglomerated in each community and the boundaries between groups are not clear. However, some themes can be associated for each communities, based on the Top-K terms analysis.","The topics emerging from each community did not exhibit strictly distinct boundaries; how-
+ever, certain unique terms were associated with each community. For instance, terms like
+‘hire’ and ‘job’ were prominent in Community 0, ‘education’ and ‘training’ were prevalent
+in Community 1, while Community 2 featured terms such as ‘pay’ and ‘improve’. Based
+on these key terms, the initial interpretation of each community’s focus can be summarized
+as follows: participants in Community 0 discussed the concept of ‘equal hiring practices
+across genders’, Community 1 emphasized the importance of “providing equal training op-
+portunities’, and Community 2 focused on ‘equal pay and improving gender equality in
+compensation’. "," To look into the main topics for each cluster, Top-7 frequent
+terms were observed.
+•Community 0: people, make, job, sex, mixed, hire, promotion
+•Community 1: woman, gender, equal, position, scheme, education, training
+•Community 2: men, woman, equality, equal, gender, pay, improve","K-means clustering was applied to the non-political context data ’knowledge-exploration’
+by the question “How could we improve gender equality at work?”. The clusters can be
+checked on Figure 3.13 which was visualized on UMAP dimensions after the dimensionality
+reduction. The K-means detected roughly 3 clusters, with the borders between them were
+not strictly clear. The data points in each cluster were sparse, and the shape of the clusters
+were similar between the cluster 0 and cluster 1. Cluster 2 showed diﬀerent shape and also
+smaller than the 2 other clusters. "
+What are the communities found in dataset ANES?,"LDA showed three different communities, which are difficult to identify unique themes for each topic. Clustering model showed there are unique terms in each community such as, social and economy in community 0, division and partisianship in community 1, citizen and state in community 2.","The application of Latent Dirichlet Allocation(LDA) on the ANES dataset[2] which consists
+of responses to the open-ended survey question “What do you think are the most important
+problems facing this country?”, revealed the presence of three distinct communities. In
+this context, each respondent’s answer constitutes an individual document, and topics that
+group similar documents were identified as communities. Through eyeballing method, the
+seven most frequent terms associated with each community were extracted and are presented
+below.
+•Community 0: racism, health, covid, climate, care, police, lack
+•Community 1: people, need, covid, country, economy, get, pandemic
+•Community 2: covid, 19, economy, country, people, pandemic, virus
+From the top-N terms result, it was diﬃcult to identify unique themes for each topic. This
+is because the three communities are sharing terms of identical theme such as ‘covid’, ’pan-
+demic’, ’country’, ’economy’. Community 0 is slightly diverged from the other communities,
+as the terms ’racism’, ’climate’ were noted in the top-N terms.","Using K-means clustering method, the ANES respondents were grouped in to 3 communities
+which was aligning with the number of topics found from LDA. Unlike LDA, the clusters
+were made in feature space and the Figure 3.3 drew the clusters on the dimensions reduced
+by UMAP. The silhouette score of clustering method was 0.878, which indicated that the
+clusters identified were well-defined and distinct from each other. From each community
+responses, the top 7 most frequent terms were found as below.
+Figure 3.3: K-means clustering on ANES data. The respondents were grouped into three distinct
+clusters after clustering process. The cluster label can be given 0, 1, 2 following the
+legend color gradation bar on the right-side of figure.
+•Community 0: social, issue, people, pandemic, make, economy, suﬀer
+•Community 1: division, covid, people, partisanship, 19, healthcare, disparity
+•Community 2: industry, need, thing, state, citizen, go, pandemic","The top 7 terms result is diﬃcult to be interpreted with only the terms, but we could see that
+the three communities share ‘pandemic’ keywords. Also, compared to the LDA result, each
+community have more unique terms such as community 0 represents ‘social’, ‘economy’, then
+community 1 does ‘division, partisanship’, and community 2 about ‘citizen’, and ‘state’. It
+was still diﬃcult to see the clear diﬀerence between the responses from diﬀerent communities."
+Which features in dataset ANES influenced on the emergent topics in survey responses when analyzed through LDA?,"Political leanings, Religion features influenced on the topics emergent from the participants response.","Table 3.25: Table of statistically significant features across topics.
+Significant features detected from LDA in Experiment 1 are ‘Political Leaning (Pol.
+lean.)’ and ‘Religion’. With clustering approach in Experiment 2, every demographic
+features considered are identified as statistically significant. In Experiment 2, there
+was no significant features detected from LDA, while ‘Education’ was identified to be
+significant feature from clustering approach.","This indicates that the possibility of observing the
+data under the null Hypothesis(H0) is exceedingly low. Thus, we reject the hypothesis that
+the topics emerging from open-ended responses in political domains are irrelevant of the
+political leanings of the respondents. Also, the influence of each community label on the
+chi-square test could be observed from the residuals standardization. When looking at the
+standardized residuals, whose absolute values are larger than 2, both political leanings in
+community 0 showed extreme residuals. This highlighted that the actual distribution of
+‘POST_president’ variable significantly diﬀers from what was expected under the null hy-pothesis. In other words, thecommunity 0 reflects political polarization, aligning topics with
+specific political leanings. ","In addition to the feature ‘Political Leanings’, other demographic features of participants
+were also analyzed and checked for their influence on the emerging topics from the open-
+ended responses. Among the originally chosen features, only the feature ‘Religion’ was
+confirmed to be correlated to the emerging topics from the open-ended responses."
+What is the hypothesis in this research and what is the conclusion on its verification?,"Null hypothesis is that topics are independent of political leanings of participants. When it comes to the survey in political events, the topics can be dependent of political leanings of participants. However, when the survey is out of the explicit political scope, the political leanings of participants do not significantly shape the textual data. Therefore, null hypothesis is rejected in political context survey and cannot be rejected in non-political context survey. ","In light of these challenges, this study seeks to specify the nuanced characteristics of opinions
+shaped by political aﬃliations. The primary research question to serve this purpose is,
+RQ: How do political leanings influence emergent topics in open-ended survey responses
+across political and non-political domains? ","This research question forms the foundation for exploring the existence and manifestations
+of political polarization within textual data.
+By leveraging open-ended survey responses enriched with demographic and political ori-
+entation information, this study aims to identify recurring topics that reflect individuals’
+political identities.","This research aimed to examine the influence of respondents’ political leanings on open-
+ended survey responses while accounting for potential political polarization, particularly in
+non-political contexts. The analysis revealed that political preferences do not significantly
+shape the textual data produced by respondents when the survey is conducted outside the
+scope of explicit political events. This implies that non-political context surveys would
+be less likely to be biased by political polarization. However, explicitly political context
+surveys bear the risks of significant bias of polarization, for which policy makers should take a
+critical consideration: polarization should be accounted for at every stage of policy making,
+from survey design to policy implementation."

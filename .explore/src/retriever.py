@@ -4,7 +4,7 @@ from langchain_chroma import Chroma
 from langchain_community.chat_models import ChatOllama
 from langchain_core.prompts import PromptTemplate
 
-# Format the document to be a single string
+# Format invoked context to be a single string
 def format_docs(docs):
     return "\n\n".join(doc.page_content for doc in docs)
 
@@ -30,6 +30,9 @@ def define_retriever(vector_store: Chroma):
     return compression_retriever
 
 def make_retrieval(retriever: ContextualCompressionRetriever, retrieval_query: list):
+    """
+    Retrieve the releant chunks of documents with rewritten query and sort the chunks by its relevance score.
+    """
     retrieval_result = []
     for item in retrieval_query:
         retrieval_result.append(retriever.invoke(item['rewritten_query']))

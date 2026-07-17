@@ -8,18 +8,21 @@ dataset:
   sample_size: 100
   random_seed: 42
 
+rewritten_query:
+  path: "/Users/hyosangkim/Desktop/repo/observatory-rag/.explore/output/rewriting_query_output.json"
+
 embeddings:
   model_name: "nomic-embed-text"
 
 vector_store:
   name: "chroma"
-  collection_name: "collection"
+  collection_name: "chroma-collection"
 
 retriever:
   top_k: 5
 
 llm:
-  model_name: "mistral:latest"
+  model_name: "llama3.1:8B"
   parameters:
     temperature: 0.0
 
